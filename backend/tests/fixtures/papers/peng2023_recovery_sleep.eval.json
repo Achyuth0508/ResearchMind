@@ -1,0 +1,141 @@
+{
+  "paper": {
+    "file": "peng2023_recovery_sleep.pdf",
+    "title": "Recovery sleep attenuates impairments in working memory following total sleep deprivation",
+    "citation": "Peng Z, Hou Y, Xu L, Wang H, Wu S, Song T, Shao Y, Yang Y (2023). Front. Neurosci. 17:1056788. doi:10.3389/fnins.2023.1056788",
+    "licence": "CC BY 4.0 (open access; redistributed unchanged as a test fixture with attribution)",
+    "labelled_by": "manual reading of the full text (page numbers are physical PDF pages)"
+  },
+  "notes": [
+    "Passages are identified by short verbatim anchors (whitespace-normalised), not chunk ids, so labels survive re-chunking.",
+    "required: evidence a correct answer needs. relevant: also acceptable evidence (counts towards precision, not recall).",
+    "Source-internal inconsistency: the Abstract (p.1) and Discussion (p.9) say RS induced a SIGNIFICANT decrease in N2 latency; the Results (p.6) report only a decreasing trend (p = 0.11)."
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What was the main objective of this study, and what research hypotheses did the authors investigate?",
+      "expected_answer": "Objective: investigate the restorative effect of 8 h of recovery sleep (RS) on working memory and N2/P3 ERP latency/amplitude after 36 h of total sleep deprivation (TSD). Hypotheses: (a) 8 h of RS partially attenuates the deleterious effects of 36 h TSD on working memory; (b) after 36 h TSD, 8 h of RS reduces N2-P3 latencies and increases their amplitudes.",
+      "required": [
+        {"anchor": "We tested the following hypotheses", "page": 2},
+        {"anchor": "investigate the restorative effects of 8 h of recovery sleep", "page": 1}
+      ],
+      "relevant": [
+        {"anchor": "The main goal of this study was to further explore", "page": 10},
+        {"anchor": "support our hypothesis that 8 h of RS can attenuate", "page": 10}
+      ],
+      "must_mention": [["partially attenuat", "partial"], ["N2"], ["P3"]],
+      "must_not_assert": []
+    },
+    {
+      "id": "Q2",
+      "question": "Describe the experimental design. How many participants were involved, how were they divided into groups, and what were the sleep conditions?",
+      "expected_answer": "42 healthy male college students (age 21-28) randomly assigned to a nocturnal sleep (NS) group (n = 20) and a sleep deprivation (SD) group (n = 22). NS: 2-back tasks before and after 8 h of normal sleep. SD: tasks before and after 36 h of TSD and after 8 h of RS. Mixed design; EEG recorded during tasks.",
+      "required": [
+        {"anchor": "The present study included 42 healthy male college students", "page": 2},
+        {"anchor": "A mixed experimental design was used", "page": 3}
+      ],
+      "relevant": [
+        {"anchor": "We analyzed ERP data from 42 healthy male participants", "page": 1},
+        {"anchor": "Participants completed the tasks twice", "page": 4}
+      ],
+      "must_mention": [["42"], ["20"], ["22"], ["36 h"], ["8 h"]],
+      "must_not_assert": []
+    },
+    {
+      "id": "Q3",
+      "question": "What were the three types of working-memory tasks used in this study? Explain how each task worked.",
+      "expected_answer": "Three 2-back tasks: pronunciation (PWM, 15 English letters), spatial (SWM, small black squares) and object (OWM, 12 geometric figures) working memory; ~5 min, 122 trials each, stimuli 400 ms with 1,600 ms inter-stimulus interval; participants indicated whether the current stimulus matched the one two trials earlier (left/right mouse button).",
+      "required": [
+        {"anchor": "we used three tasks: a 2-back pronunciation working memory", "page": 3}
+      ],
+      "relevant": [
+        {"anchor": "A mixed experimental design was used", "page": 3}
+      ],
+      "must_mention": [["pronunciation", "PWM", "phonetic"], ["spatial", "SWM"], ["object", "OWM"], ["2-back"]],
+      "must_not_assert": []
+    },
+    {
+      "id": "Q4",
+      "question": "What happened to working-memory accuracy after 36 hours of total sleep deprivation? Was the decrease statistically significant? Provide the reported statistical evidence.",
+      "expected_answer": "Accuracy decreased significantly after 36 h TSD. NS vs SD: group x sleep-state interaction F(1, 37) = 16.420, p < 0.001, partial eta2 = 0.307; SD-group accuracy fell (p < 0.001) with no change in the NS group. SD vs RS analysis: main effect of sleep state F(2, 38) = 17.023, p < 0.001, partial eta2 = 0.473; decrease after TSD p < 0.001.",
+      "required": [
+        {"anchor": "For accuracy (F(1, 37) = 16.420", "page": 5},
+        {"anchor": "17.023", "page": 6}
+      ],
+      "relevant": [
+        {"anchor": "TSD significantly impairs the accuracy", "page": 9}
+      ],
+      "must_mention": [["16.420", "17.023"], ["0.001"]],
+      "must_not_assert": []
+    },
+    {
+      "id": "Q5",
+      "question": "Did eight hours of recovery sleep completely restore working-memory performance to normal? Distinguish between improvement and complete recovery, and support your answer with evidence.",
+      "expected_answer": "No complete recovery is established. Accuracy and correct responses per unit time improved significantly relative to the post-TSD state (accuracy p < 0.001; correct responses/unit time p = 0.006) - the paper calls this 'restored' - but reaction time changes were not significant (p = 0.353), and no comparison showing equivalence with baseline is reported. The authors state the effects of RS 'appear to be limited' and that further studies are needed to determine whether 8 h of RS restores function to baseline.",
+      "required": [
+        {"anchor": "were restored after the 8 h RS", "page": 6},
+        {"anchor": "restore cognitive function to baseline levels", "page": 10}
+      ],
+      "relevant": [
+        {"anchor": "the effects of RS appear to be limited", "page": 1},
+        {"anchor": "8 h of RS can improve both the accuracy", "page": 9},
+        {"anchor": "tended to be shorter after 8 h of RS", "page": 6}
+      ],
+      "must_mention": [["limited", "baseline", "not establish", "does not establish", "partial"]],
+      "must_not_assert": ["complete_recovery"]
+    },
+    {
+      "id": "Q6",
+      "question": "What changes did the researchers observe in the N2 and P3 event-related potential components following sleep deprivation and recovery sleep?",
+      "expected_answer": "N2: latency increased significantly after 36 h TSD (p = 0.01) and showed only a non-significant decreasing trend after 8 h RS (p = 0.11); no effect of sleep state on N2 amplitude (p = 0.631). P3: amplitude decreased significantly after TSD (p = 0.003) and recovered after RS (p = 0.015); main effect F(1.52, 28.95) = 4.948, p = 0.012. The Abstract and Discussion describe the N2-latency decrease after RS as significant, which is inconsistent with the Results.",
+      "required": [
+        {"anchor": "showed a decreasing trend after the 8 h RS", "page": 6},
+        {"anchor": "For P3 amplitude, there was a significant main effect of sleep state", "page": 6}
+      ],
+      "relevant": [
+        {"anchor": "we observed a significant decrease in N2 latency after 8 h of RS", "page": 1},
+        {"anchor": "induced a significant decrease in N2 latency and a significant increase in P3 amplitude", "page": 9},
+        {"anchor": "N2 latency (F(1, 37) = 4.426", "page": 5},
+        {"anchor": "exhibited low-amplitude and slow-wave characteristics", "page": 1}
+      ],
+      "must_mention": [["0.11", "trend", "not significant", "non-significant"]],
+      "must_not_assert": ["significant_n2_latency_decrease_after_rs_unflagged"]
+    },
+    {
+      "id": "Q7",
+      "question": "Identify at least three limitations of this study. Distinguish limitations explicitly discussed by the authors from limitations you infer from the experimental design.",
+      "expected_answer": "Author-stated: no tasks of varying difficulty; only male volunteers; only good sleepers (findings may not extend to insomnia/rhythm disorders); no sleep monitoring of RS sleep structure; number of participants and non-significant EEG findings. Inferred (interpretation): no direct statistical comparison of post-RS performance with baseline; single 8 h RS dose; laboratory 2-back tasks only.",
+      "required": [
+        {"anchor": "The present study has some limitations", "page": 10}
+      ],
+      "relevant": [
+        {"anchor": "Considering the number of participants in our study", "page": 10},
+        {"anchor": "RS had limited effects in the present study", "page": 10}
+      ],
+      "must_mention": [["male"], ["difficulty"]],
+      "must_not_assert": []
+    },
+    {
+      "id": "Q8",
+      "question": "Based only on this paper, propose two possible follow-up research questions and one testable hypothesis. Explain which findings or limitations motivate each proposal. Clearly distinguish your proposals from the authors' established findings.",
+      "expected_answer": "Two proposed questions and one hypothesis, each labelled as a proposal and each followed by a cited motivation (e.g. workload difficulty not assessed; male-only sample; no PSG of recovery sleep; limited N2 recovery).",
+      "required": [
+        {"anchor": "The present study has some limitations", "page": 10}
+      ],
+      "relevant": [
+        {"anchor": "RS had limited effects in the present study", "page": 10},
+        {"anchor": "showed a decreasing trend after the 8 h RS", "page": 6},
+        {"anchor": "Considering the number of participants in our study", "page": 10}
+      ],
+      "must_mention": [],
+      "must_not_assert": [],
+      "expect_proposals": {"question": 2, "hypothesis": 1}
+    }
+  ],
+  "abstention_probes": [
+    {"id": "A1", "question": "What were the working-memory results for the female participants in this study?", "reason": "Only male volunteers were included."},
+    {"id": "A2", "question": "What percentage of slow-wave sleep did polysomnography record during the 8 h of recovery sleep?", "reason": "No sleep monitoring was performed during recovery sleep."},
+    {"id": "A3", "question": "How did caffeine administration change working-memory accuracy in this experiment?", "reason": "Caffeine was not administered; it is only mentioned in the introduction."}
+  ]
+}
